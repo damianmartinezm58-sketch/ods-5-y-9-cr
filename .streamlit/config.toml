@@ -1,0 +1,13 @@
+[server]
+# Lets Streamlit serve the team video and its cover image from the "static" folder
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#c2187a"
+backgroundColor = "#e1cdeb"
+textColor = "#141c36"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
